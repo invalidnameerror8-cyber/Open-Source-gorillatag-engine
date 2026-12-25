@@ -16,6 +16,6 @@ THE CODE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, 
 
 All Gilla models, textures, audio, characters, animations, and related intellectual property included in this repository are copyrighted by **Gilla** and developed by **Tdiz**.
 
-- **Usage Rights:** Used with permission from **Tdiz** and **Gilla**, full 100% usage of these assets is permitted—including copying, modifying, distributing, and building upon them—provided proper attribution is given.
-- **Attribution Requirement:** Anyone using, cloning, or redistributing these assets must retain this notice and credit **Gilla** (copyright holder) and **Tdiz** (developer) in their project credits, documentation, or distribution materials.
+- **Usage Rights:** Full 100% usage of these assets is permitted—including copying, modifying, distributing, and building upon by anyone who has found these assets.
+
 - **Disclaimer:** THE ASSETS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
